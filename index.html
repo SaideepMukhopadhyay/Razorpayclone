@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Razorpay Clone - Powering Disruptive Banking & Payments</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bold">Razorpay</span><span class="logo-dot">.</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="#payments" class="nav-link">Payments <i class="fa-solid fa-chevron-down text-xs"></i></a></li>
+                <li><a href="#banking" class="nav-link">Banking</a></li>
+                <li><a href="#line-of-credit" class="nav-link">Line of Credit</a></li>
+                <li><a href="#payroll" class="nav-link">Payroll</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <button class="btn btn-secondary">Log In</button>
+                <button class="btn btn-primary">Sign Up <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Power your finance, grow your business</h1>
+                <div class="heading-bar"></div>
+                <p>Accept payments from customers, automate payouts to vendors & employees, and manage your business finance with the Razorpay platform.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary btn-lg">Sign Up Now</button>
+                    <a href="#" class="cta-link">Explore Features <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="main-card">
+                    <div class="card-header">
+                        <span>Payment Status</span>
+                        <span class="status-badge">Success</span>
+                    </div>
+                    <div class="card-amount">₹ 48,500.00</div>
+                    <div class="card-graph">
+                        <div class="bar" style="height: 40%"></div>
+                        <div class="bar" style="height: 60%"></div>
+                        <div class="bar" style="height: 45%"></div>
+                        <div class="bar animate-bar" style="height: 90%"></div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <i class="fa-solid fa-circle-check text-green"></i>
+                    <div>
+                        <h4>Payment Received</h4>
+                        <p>via UPI</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fa-solid fa-bolt text-blue"></i>
+                    <div>
+                        <h4>Instant Payout</h4>
+                        <p>To Vendor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M1200 120L0 16.48V0h1200v120z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </header>
+
+    <section class="features" id="payments">
+        <div class="container">
+            <div class="section-header">
+                <h2>Accept Payments with Ease</h2>
+                <p>Supercharge your business with the most robust payment suite in the market.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper bg-blue">
+                        <i class="fa-solid fa-credit-card"></i>
+                    </div>
+                    <h3>Payment Gateway</h3>
+                    <p>Integrate our elegant, checkout form directly on your app or website. Supports 100+ payment methods seamlessly.</p>
+                    <a href="#" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper bg-green">
+                        <i class="fa-solid fa-link"></i>
+                    </div>
+                    <h3>Payment Links</h3>
+                    <p>Share payment links via SMS, Email, WhatsApp or Chat messages and get paid instantly without coding a single line.</p>
+                    <a href="#" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper bg-orange">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Smart Invoices</h3>
+                    <p>Create and send GST-compliant automated invoices with integrated payment fields for rapid collections.</p>
+                    <a href="#" class="card-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="showcase" id="banking">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore RazorpayX Ecosystem</h2>
+                <p>Manage corporate banking, payouts, and automated credit lines natively.</p>
+            </div>
+
+            <div class="tab-container">
+                <div class="tab-menu">
+                    <button class="tab-btn active" data-tab="payouts">Automated Payouts</button>
+                    <button class="tab-btn" data-tab="cards">Corporate Cards</button>
+                    <button class="tab-btn" data-tab="vendor">Vendor Payments</button>
+                </div>
+
+                <div class="tab-content active" id="payouts">
+                    <div class="tab-grid">
+                        <div class="tab-text">
+                            <h3>Run instant vendor & salary payouts</h3>
+                            <p>Send money to bank accounts, UPI IDs, or wallets 24x7 without adding cooling periods. Set up custom multi-level approvals for complete transparency.</p>
+                            <button class="btn btn-primary">Get Started</button>
+                        </div>
+                        <div class="tab-image">
+                            <div class="mock-ui">
+                                <div class="mock-header">Payout Summary</div>
+                                <div class="mock-body">
+                                    <div class="mock-row"><span>Vendor A</span> <span class="text-green">₹1,20,000</span></div>
+                                    <div class="mock-row"><span>Salary Batch</span> <span class="text-green">₹14,50,000</span></div>
+                                    <div class="mock-row"><span>Tax Payout</span> <span class="text-orange">Pending Approval</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="cards">
+                    <div class="tab-grid">
+                        <div class="tab-text">
+                            <h3>Smart Commercial Credit Cards</h3>
+                            <p>Get commercial credit lines with flexible limits based on your revenue. Sub-allocate dynamic budget parameters to internal teams effortlessly.</p>
+                            <button class="btn btn-primary">Apply Now</button>
+                        </div>
+                        <div class="tab-image">
+                            <div class="mock-ui card-mock">
+                                <div class="credit-card-ui">
+                                    <div class="card-brand">RazorpayX Business</div>
+                                    <div class="card-number">•••• •••• •••• 8824</div>
+                                    <div class="card-footer"><span>LIMIT: ₹5,00,000</span><span>VISA</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="vendor">
+                    <div class="tab-grid">
+                        <div class="tab-text">
+                            <h3>Automated Invoice Processing</h3>
+                            <p>Upload scans of tax invoices. Our proprietary AI automatically populates vendor profiles, TDS rules, line-items, and sets up payout queues.</p>
+                            <button class="btn btn-primary">Try OCR Demo</button>
+                        </div>
+                        <div class="tab-image">
+                            <div class="mock-ui">
+                                <div class="mock-header">AI Invoice Scan</div>
+                                <div class="mock-body">
+                                    <p class="text-xs text-muted">Scanning invoice_042.pdf...</p>
+                                    <div class="progress-bar-mock"><div class="fill"></div></div>
+                                    <div class="mock-row text-xs"><span>Detected Base Amount:</span> <strong>₹45,000</strong></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <h3>Razorpay.</h3>
+                <p>Razorpay is India’s leading payments and banking platform powering business finance for startups and enterprises alike.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Products</h4>
+                <ul>
+                    <li><a href="#">Payment Gateway</a></li>
+                    <li><a href="#">Payment Links</a></li>
+                    <li><a href="#">RazorpayX Banking</a></li>
+                    <li><a href="#">Corporate Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help & Support</a></li>
+                    <li><a href="#">Developer Docs</a></li>
+                    <li><a href="#">API Reference</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Razorpay Clone. Built for demonstration purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
